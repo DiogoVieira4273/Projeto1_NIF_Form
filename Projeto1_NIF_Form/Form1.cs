@@ -75,23 +75,23 @@ namespace Projeto1_NIF_Form
             }
             if (Inserir_NIF.Text == "504213660")
             {
-                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso Profissional\12º ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\tgn.png";
+                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso_Profissional\12ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\tgn.png";
             }
             else if (Inserir_NIF.Text == "504783661")
             {
-                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso Profissional\12º ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\sas.png";
+                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso_Profissional\12ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\sas.png";
             }
             else if (Inserir_NIF.Text == "509442013")
             {
-                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso Profissional\12º ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\nex.png";
+                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso_Profissional\12ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\nex.png";
             }
             else if (Inserir_NIF.Text == "503646172")
             {
-                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso Profissional\12º ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\tcm.png";
+                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso_Profissional\12ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\tcm.png";
             }
             else if (Inserir_NIF.Text == "506971244")
             {
-                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso Profissional\12º ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\ipl.png";
+                Inserir_Imagem_URL.Text = @"C:\Users\diogo\Desktop\Curso_Profissional\12ano\Projeto1_NIF_Form\Projeto1_NIF_Form\Logos_Empresas\ipl.png";
             }
             else
             {
